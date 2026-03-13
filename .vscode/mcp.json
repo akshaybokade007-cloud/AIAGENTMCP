@@ -1,0 +1,19 @@
+{
+    "servers": {
+        "github": {
+            "type": "http",
+            "url": "https://api.githubcopilot.com/mcp/",
+            "env": {
+                "GITHUB_PERSONAL_ACCESS_TOKEN": "<YOUR_GITHUB_PAT_HERE>"
+            }
+        }
+    },
+    "inputs": [
+        {
+            "id": "githubToken",
+            "type": "promptString",
+            "description": "Enter your GitHub Personal Access Token (Classic) with 'repo' scope",
+            "password": true
+        }
+    ]
+}
